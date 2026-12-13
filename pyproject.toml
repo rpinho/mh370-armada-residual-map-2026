@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mh370-armada-residual-map"
+version = "1.0.0"
+description = "Terrain-aware Bayesian residual probability map of the MH370 7th-arc seabed search through Ocean Infinity Armada 78-06 / 86-05 Phases 1-4 (2026-12-13)."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "rasterio",
+    "shapely",
+    "pillow",
+    "pyproj",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

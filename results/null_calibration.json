@@ -1,0 +1,88 @@
+{
+  "seed": 20261213,
+  "total_trials": 6000,
+  "elapsed_sec": 7.7,
+  "all_gates_passed": true,
+  "gates": {
+    "gate_1_total_trials_ge_4000": true,
+    "gate_2_model_a_falsely_excludes_steep_shadowed_wreckage": true,
+    "gate_3_models_b_c_zero_false_exclusion": true,
+    "gate_4_models_bc_beat_a_on_steep_top20_recovery": true,
+    "gate_5_real_search_clears_more_prior_than_shifted_null": true
+  },
+  "suite1_flat_terrain_injection": {
+    "n_trials": 1000,
+    "n_candidate_cells": 62117,
+    "frac_surviving_in_searched_terrain": 0.732,
+    "false_exclusion_rate": {
+      "Model_A": 0.732,
+      "Model_B": 0.0,
+      "Model_C": 0.0
+    },
+    "top10pct_area_recovery": {
+      "Model_A": 0.264,
+      "Model_B": 0.135,
+      "Model_C": 0.105
+    },
+    "top20pct_area_recovery": {
+      "Model_A": 0.268,
+      "Model_B": 0.254,
+      "Model_C": 0.205
+    },
+    "mean_true_survival_in_regime": 0.2457
+  },
+  "suite1_steep_broken_ridge_injection": {
+    "n_trials": 1000,
+    "n_candidate_cells": 13042,
+    "frac_surviving_in_searched_terrain": 0.967,
+    "false_exclusion_rate": {
+      "Model_A": 0.967,
+      "Model_B": 0.0,
+      "Model_C": 0.0
+    },
+    "top10pct_area_recovery": {
+      "Model_A": 0.032,
+      "Model_B": 0.822,
+      "Model_C": 0.848
+    },
+    "top20pct_area_recovery": {
+      "Model_A": 0.033,
+      "Model_B": 0.88,
+      "Model_C": 0.947
+    },
+    "mean_true_survival_in_regime": 0.543
+  },
+  "suite2_scrambled_prior_null": {
+    "n_trials": 2000,
+    "observed_remaining_prior_mass_B": 0.2551,
+    "cross_track_shift_null_mean": 0.5073,
+    "cross_track_shift_null_sd": 0.2146,
+    "p_value_real_search_beats_shifted_null": 0.084,
+    "along_arc_strip_perm_null_mean": 0.3,
+    "along_arc_strip_perm_null_sd": 0.0347,
+    "p_value_along_arc_strip_perm": 0.114
+  },
+  "suite3_ais_radius_and_drift_sensitivity": {
+    "n_trials": 2000,
+    "newly_cleared_25nm_km2_p05_p50_p95": [
+      53.5,
+      101.7,
+      164.0
+    ],
+    "newly_cleared_40nm_km2_p05_p50_p95": [
+      3818.4,
+      5291.2,
+      6351.2
+    ],
+    "remaining_prior_mass_B_p05_p50_p95": [
+      0.2513,
+      0.2554,
+      0.2587
+    ],
+    "model_c_south_of_34p5S_frac_p05_p50_p95": [
+      0.9815,
+      0.9851,
+      0.9855
+    ]
+  }
+}
