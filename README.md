@@ -1,5 +1,7 @@
 # MH370 Armada 78-06 / 86-05 Residual Probability Map (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164899.svg)](https://doi.org/10.5281/zenodo.25164899)
+
 > **Policy Notice:** This archival open-science repository is under a **social embargo** (no X/social media promotion or external outreach). See [`LAUNCH_FACTS.md`](LAUNCH_FACTS.md).
 
 A pre-registered, terrain-aware Bayesian residual probability map of the **Malaysia Airlines Flight 370 (MH370)** 7th-arc seabed search (`32.0°S–39.0°S`), combining:
@@ -138,3 +140,20 @@ python -m src.run_unblinded
 ## License
 
 Released under [CC-BY-4.0](LICENSE).
+
+---
+
+## Citation
+
+```bibtex
+@software{pinho_2026_mh370_armada_residual_map,
+  author       = {Pinho, Ricardo},
+  title        = {{Terrain-Aware Bayesian Residual Probability Map of the MH370 7th-Arc Seabed Search Through Ocean Infinity Armada 78-06 / 86-05 Phases 1-4 (2026)}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25164899},
+  url          = {https://doi.org/10.5281/zenodo.25164899}
+}
+```

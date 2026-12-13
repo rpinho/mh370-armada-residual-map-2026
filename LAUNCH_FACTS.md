@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-armada-residual-map-2026
-- **Zenodo DOI:** *(pending Zenodo minting; updated upon release)*
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25164899 (Concept DOI: `10.5281/zenodo.25164898`; Record: https://zenodo.org/records/25164899)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1 + R2) performed by AI agents; numbers reproduced from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R2 **`VERDICT: ACCEPT`** (`6/6` pytest passed with 0 warnings on full raw dataset; peak RSS `< 0.4 GB` across all scripts; fresh-clone bit-for-bit reproducibility verified — see `REFEREE_R1.md` and `REFEREE_R2.md`).
